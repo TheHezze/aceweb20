@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /studentresources
+Disallow: /studentresources.html
+
+Sitemap: https://www.acedrivingschool.ca/sitemap.xml
